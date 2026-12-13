@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The jargon shared by the people of an edge organization (the skill percipuum, section Repository lists,
+     in PA-DATA-GP/core-skills). member-strength is a term's starting strength for a member, 0 to 3. -->
+<percipua repository="edge-organization" field="Edge organizations" updated="2026-12-13">
+  <term name="edge organization" member-strength="2">
+    <meaning>An organization that pushes authority to the people at its edge, closest to the work, so each piece of work has one owner who decides on it.</meaning>
+    <source>edge-organization/SKILL.md</source>
+  </term>
+  <term name="owner" member-strength="3">
+    <meaning>The one person who decides on and acts on a piece of work, such as an account, project, customer or task.</meaning>
+    <source>edge-organization/SKILL.md</source>
+  </term>
+  <term name="pulled in" member-strength="2">
+    <meaning>Said of a specialist whom the owner brings into the owner's work for one part of it.</meaning>
+    <source>edge-organization/SKILL.md</source>
+  </term>
+  <term name="stepped in" member-strength="1">
+    <meaning>Said of a person who asks about work that the person does not own; for that ask, the work is that person's to act on.</meaning>
+    <source>edge-organization/SKILL.md</source>
+  </term>
+</percipua>
